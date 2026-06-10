@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    <h1>Student form</h1>
+
+    <form action="">
+        <fieldset >
+
+            <legend>STUDENT FORM</legend>
+
+            <label for="sname">Student Name  </label>
+            <input type="text" placeholder="Enter Your Name" id="sname" name="sname" required>
+            <br><br>
+            <label for="pno">Phone No  </label>
+            <input type="tel" placeholder="Enter your Number" id="pno" name="pno" maxlength="10">
+            <br><br>
+            <label for="pass">Password  </label>
+            <input type="password" placeholder="Enter the Password" id="pass" name="pass" readonly>
+             </label>
+           <br><br>
+            <label for="DOB">Date of Birth  </label>
+            <input type="date" placeholder="Enter Your Name" id="DOB" name="dob">
+            <br><br>
+            <label for="DOB">Date of Birth  </label>
+            <input type="month" placeholder="Enter Your Name" id="DOB" name="dob">
+            <br><br>
+            <label for="age">Age  </label>
+            <input type="number" placeholder="Enter your age" id="age" name="age">
+            <br><br>
+            <label for="email">Email </label>
+            <input type="email" placeholder="Enter the Email" id="email" name="email" value="@gmail.com">
+            <br><br>
+             <label for="pass">Password  </label>
+            <input type="password" placeholder="Enter the Password" id="pass" name="pass" minlength="5">
+             </label>
+            <br><br>
+
+             <label for="sub">Subject  </label>
+             <br><br>
+             <label for="sub1">HTML</label>
+             <input type="checkbox" id="sub1" name="sub1">
+             <label for="sub2">CSS</label>
+             <input type="checkbox" id="sub2" name="sub2">
+             <label for="sub3">JavaScript</label>
+             <input type="checkbox" id="sub3" name="sub3">
+             </label>
+             <br><br>
+
+             <label for="gen">Select Gender  </label>
+             <br><br>
+             <label for="m">Male</label>
+             <input type="radio" id="m" name="gender" value="m">
+             <label for="f">Female</label>
+             <input type="radio" id="f" name="gender" value="f">
+             <label for="g">Other</label>
+             <input type="radio" id="t" name="gender" value="g">
+             </label>
+             <br><br>
+
+              <label for="addr">Address </label>
+              <br>
+            <textarea name="sadd" id="addr" placeholder="enter your add"></textarea>
+            <textarea name="sadd" id="addr" placeholder="enter your add" rows="4" cols="8"></textarea>
+            <br><br>
+
+
+            <label for="">select any one course</label>
+           <select id="course" name="course">
+             <option value="">--Choose a course--</option>
+             <option value="java">Java Programming</option>
+             <option value="python">Python Programming</option>
+             <option value="sql">SQL Database</option>
+             <option value="security">Cybersecurity Fundamentals</option>
+             <option value="Analyst">Data Analyst</option>
+           </select>
+           <br><br>
+           
+           <button type="reset">Signup</button>
+            <button type="submit">register</button>
+            <button disabled="disabled">disable</button>
+
+        </fieldset>
+
+    </form>
+</body>
+</html>

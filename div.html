@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>div tag</title>
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+
+        }
+        #nav{
+            background-color: rgba(213, 232, 38, 0.285);
+            display: flex;
+            height: 80px;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+        ul{
+            display: flex;
+            gap: 20px;
+            
+        }
+        li{
+            list-style: none;
+            font-size: 18px;
+            text-transform: capitalize;
+            cursor: pointer;
+            letter-spacing: 2px;
+            font-weight: bolder;
+        }
+        #main{
+            height: 250px;
+            background-color: rgba(193, 171, 27, 0.623);
+            display: flex;
+            justify-content: center;
+            align-items:center;
+            flex-direction: column;
+            gap: 10px;
+
+        }
+        #section{
+            height: calc(100vh -330px);
+            background-color: rgba(136, 118, 12, 0.623);
+            display: flex;
+            justify-content:space-around;
+            align-items:center;
+          
+
+        }
+        .card{
+            height: 200px;
+            width: 300px;
+
+            background-color:whitesmoke;
+            border-radius: 20px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 5px gainsboro;
+
+
+        }
+    </style>
+</head>
+<body>
+    <div id="nav">
+        <h2>My Logo</h2>
+        <ul>
+            <li>home</li>
+            <li>about</li>
+            <li>contact</li>
+        </ul>
+    </div>
+
+    <div id="main">
+        <h1>Welcome to my Application</h1>
+        <p>here you will get 20% discount</p>
+        <button>Shop Now</button>
+    </div>
+
+    <div id="section">
+        <div class="card">
+            <h3>I am Card1</h3>
+
+        </div>
+        <div class="card">
+            <h3>I am Card2</h3>
+
+        </div>
+        <div class="card">
+            <h3>I am Card3</h3>
+
+        </div>
+    </div>
+
+</body>
+</html>
